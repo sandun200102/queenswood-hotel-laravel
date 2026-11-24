@@ -1,0 +1,1 @@
+export default {content:['./resources/views/**/*.blade.php','./resources/src/**/*.{js,jsx}'],theme:{extend:{colors:{forest:'#153b32',gold:'#bb965c',cream:'#f6f3ec'},fontFamily:{serif:['var(--font-heading)'],sans:['var(--font-body)']}}},plugins:[]}

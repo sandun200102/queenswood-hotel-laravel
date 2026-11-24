@@ -1,0 +1,2 @@
+import React, { useEffect } from 'react';
+export default function Reveal({children,className='',delay=0}){const ref=React.useRef(null);useEffect(()=>{if(!('IntersectionObserver'in window))return;const ob=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');ob.unobserve(e.target)}}),{threshold:.12});if(ref.current)ob.observe(ref.current);return()=>ob.disconnect()},[]);return <div ref={ref} className={'scroll-reveal '+className} style={{transitionDelay:delay+'ms'}}>{children}</div>}
